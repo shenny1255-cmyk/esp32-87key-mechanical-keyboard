@@ -1,0 +1,8 @@
+# Tắt PSRAM hoàn toàn để giải phóng GPIO 33-38
+# Trên ESP32-S3 N16R8 (WROOM-2), các GPIO này bị chiếm bởi Octal PSRAM OPI controller
+# Bàn phím HID không cần PSRAM (chỉ cần ~10KB RAM cho ma trận + USB stack)
+CONFIG_SPIRAM=n
+CONFIG_SPIRAM_BOOT_INIT=n
+CONFIG_SPIRAM_IGNORE_NOTFOUND=n
+CONFIG_SPIRAM_USE_MALLOC=n
+CONFIG_ESP32S3_SPIRAM_SUPPORT=n
