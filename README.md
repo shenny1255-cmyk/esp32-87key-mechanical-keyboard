@@ -4,7 +4,7 @@ A custom, DIY 87-key (Tenkeyless Layout) mechanical keyboard powered by the ESP3
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **Single-Mode Connectivity:** Reliable USB-wired keyboard operation powered directly via the ESP32-S3 microcontroller.
 - **Hand-Wired Matrix:** Built without a traditional PCB—switches are hand-wired into a rows-and-columns matrix using diodes for anti-ghosting.
@@ -15,7 +15,7 @@ A custom, DIY 87-key (Tenkeyless Layout) mechanical keyboard powered by the ESP3
 
 ---
 
-## 🛠️ Hardware Component Checklist
+##  Hardware Component Checklist
 
 To build this keyboard, you will need the following components:
 
@@ -32,7 +32,7 @@ To build this keyboard, you will need the following components:
 
 ---
 
-## 📐 Matrix Layout & Hand-Wiring Guide
+##  Matrix Layout & Hand-Wiring Guide
 
 Because this project is completely hand-wired, you will need to construct the matrix manually:
 
@@ -44,7 +44,7 @@ Because this project is completely hand-wired, you will need to construct the ma
 
 ---
 
-## 💻 Firmware Setup & Flashing
+##  Firmware Setup & Flashing
 
 The firmware is configured and uploaded using the **Arduino IDE**.
 
@@ -74,5 +74,5 @@ Upload Speed: 921600
 4. Flashing
 Open the keyboard_main.ino sketch, connect your ESP32-S3 to your computer via the USB-OTG port, select the correct COM Port, and click Upload.
 
-📄 License
+ License
 This project is open-source. Please check the repository's main LICENSE file for usage terms.
